@@ -6,6 +6,7 @@ I'm a May 2026 graduate working as a Network Engineer at Leon County Schools. I'
 
 ###  Featured Repositories
 **[network-automation](https://github.com/orellbrooks/network-automation):** Python scripts and practice workflows using Netmiko and REST APIs.
+
 **[network_labs](https://github.com/orellbrooks/network_labs):** Cisco Packet Tracer topologies, network designs, and CLI verification logs.
 
 ---
